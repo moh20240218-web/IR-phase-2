@@ -1,0 +1,21 @@
+﻿query_id,type,query,why_challenging,after_phase1_processing
+K1,keyword,human pose estimation,Very broad: about a quarter of the corpus competes for the top 10,human pose estimation
+K2,keyword,medical image segmentation,Overlaps two sub-topics (segmentation and medical imaging),medical image pigmentation
+K3,keyword,real-time object detection,Speed is a second condition that many detection papers lack,real-time object detection
+K4,keyword,semi-supervised learning,"The idea appears under several names (limited labels, pseudo-labels)",semi-supervised learning
+K5,keyword,vision transformer,A method used across all four sub-topics,vision transformer
+N1,natural,how can models segment images when only a few labeled examples are available,The wording differs from paper terms such as few-shot,how can models segment images when only a few labelled examples are available
+N2,natural,methods for estimating body joints when people are partly hidden,Means occlusion without using that word,methods for estimating body joints when people are partly hidden
+N3,natural,how to work out where a person's arms and legs are in three dimensions from a picture,Everyday words that mean 3D human pose estimation,how to work out where a person's arms and legs are in three dimensions from a picture
+N4,natural,using deep learning to help doctors find disease in scans,Everyday words instead of clinical terms,using deep learning to help doctors find disease in scars
+N5,natural,making computer vision models work on data from a different source,Means domain adaptation or generalization,making computer vision models work on data from a different source
+A1,ambiguous,pose,Human pose or object/camera pose,pose
+A2,ambiguous,detection,"Object, anomaly, lesion or keypoint detection",detection
+A3,ambiguous,CT,"Computed tomography, but short and easy to mis-correct",it
+A4,ambiguous,attention,Attention mechanisms or clinical and visual attention,attention
+A5,ambiguous,foundation models,"SAM, CLIP, vision-language and medical models all qualify",foundation models
+T1,noisy,objct detecton in realtime,Missing letters and a joined word,object detection in realize
+T2,noisy,medcal imge segmentaton,A typo in every word,medial image segmentaton
+T3,noisy,humen poes estimaton,'poes' is one swap away from several words,human does estimation
+T4,noisy,lightwieght objct detecton for edge devics,Several typos plus a hardware condition,lightwieght object detection for edge device
+T5,noisy,transfomer for tumer segmantation,Typos in the key words 'transformer' and 'tumor',transformer for tumor segmantation

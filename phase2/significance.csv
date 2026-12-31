@@ -1,0 +1,9 @@
+system,metric,mean_change,better,worse,p_wilcoxon,p_ttest
+Learned (GBR),P@10,0.015,4,2,0.2356,0.3299
+Learned (GBR),Recall@10,0.0028,4,2,0.3454,0.3572
+Learned (GBR),MAP,0.0037,6,5,0.3739,0.3069
+Learned (GBR),nDCG@10,0.045,12,5,0.0191,0.0187
+Learned (logistic),P@10,-0.01,2,3,0.8918,0.4936
+Learned (logistic),Recall@10,-0.0019,2,3,0.6858,0.5529
+Learned (logistic),MAP,-0.0002,5,6,0.9292,0.9647
+Learned (logistic),nDCG@10,0.0302,10,7,0.2274,0.2016
