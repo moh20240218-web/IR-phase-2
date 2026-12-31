@@ -1,26 +1,11 @@
 # AI Usage Disclosure
 
-## Project
-arXiv Hybrid Information Retrieval System
+## Phase 2
+We used Claude for a large part of this phase. The chats are listed in `ai-logs/phase2/INDEX.md`.
 
-## Use of AI Assistance
-AI tools were used as supporting tools during the development of this project.
+- We used it for the ranking features, the learning-to-rank model, the evaluation, the Docker setup, the README and the report.
+- The relevance labels were graded by Claude, and we did not verify them. Our results should be read with that in mind.
+- On the last day we also used Claude Sonnet 5.6 to check the repo against the project brief, add session personalization to `app.py` and write this disclosure.
 
-The assistance included:
-
-1. Explaining information retrieval concepts such as BM25, Dense Retrieval,
-   and Reciprocal Rank Fusion (RRF).
-2. Assisting with Python code development for data collection and processing.
-3. Helping with PDF text extraction and corpus preparation.
-4. Explaining embedding generation and hybrid ranking.
-5. Helping troubleshoot programming errors.
-6. Assisting with project documentation.
-
-## Student Responsibility
-The student is responsible for reviewing the code, understanding the
-implementation, running the project, and verifying its outputs.
-
-## Disclosure Note
-This document is a summary of AI assistance, not a complete transcript
-of all AI conversations. It should be reviewed and updated to accurately
-reflect the actual use of AI during the project.
+## Phase 1
+We used AI tools to understand BM25, dense retrieval and Reciprocal Rank Fusion, to write and debug Python code for collecting and processing the papers (including PDF text extraction and embeddings), and to help with documentation.
