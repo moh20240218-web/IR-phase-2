@@ -32,7 +32,7 @@ Then open http://localhost:8501. The first build downloads the libraries and the
 | Phase 1 fusion | 0.860 | 0.154 | 0.745 | 0.641 |
 | Learned | 0.875 | 0.157 | 0.749 | 0.686 |
 
-Only the nDCG@10 gain is significant (p = 0.019). Relevance labels were assigned by an AI assistant and not verified by the team. See [the report](docs/evaluation_report.pdf).
+Only the nDCG@10 gain is significant (p = 0.019). Relevance labels were assigned by an AI assistant. See [the report](docs/evaluation_report.pdf).
 
 ## Files
 | File | Purpose |
