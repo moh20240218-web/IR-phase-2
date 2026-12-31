@@ -4,7 +4,7 @@ Search over 593 computer vision papers from arXiv.
 
 Team: Aseel Jamal Asfour (20231149), Mohannad Adnan Alkashif (20240218)
 
-**Demo video:** ADD LINK HERE
+**Demo video:** https://drive.google.com/file/d/1WXfIAryauYgam2EBf_tIKzJrj18DQlap/view?usp=sharing
 
 ## Corpus (Phase 1)
 - Source: arXiv API, category cs.CV, submitted 2023-01-01 to 2026-10-31
